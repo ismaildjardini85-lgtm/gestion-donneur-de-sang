@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build
+client/dist/
+
+# Environment
+.env
+server/.env
+
+# Database (will be recreated on server)
+server/database.db
+
+# Backups
+server/backups/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
